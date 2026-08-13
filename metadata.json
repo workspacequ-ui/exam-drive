@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Ujian Online CBT & Google Drive",
+  "description": "Sistem Ujian CBT Online, LMS Multi-Role (Admin, Guru, Siswa), Integrasi Google Sheets & Drive, Program Unggulan (SNBT, TKA, Sukses Ujian, Lolos PTN, Sekolah Impian), dan manajemen akun siswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
